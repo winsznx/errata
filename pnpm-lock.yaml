@@ -191,8 +191,8 @@ importers:
         specifier: 10.6.0
         version: 10.6.0
       docx:
-        specifier: 9.16.0
-        version: 9.16.0
+        specifier: 9.16.2
+        version: 9.16.2
       domhandler:
         specifier: 6.0.1
         version: 6.0.1
@@ -1604,8 +1604,8 @@ packages:
   dfa@2.0.0:
     resolution: {integrity: sha512-4Z/ig4JY/6CyXaPvkjuJu7q5+6SikugixA/1wf/52A9Z+WOJr8NFKd60pv6KCwsdVdDmCCE3JrGwPFYxNcw8xw==}
 
-  docx@9.16.0:
-    resolution: {integrity: sha512-fvAuqxV0705bEQ9OGPLt6onJqufGJTMS+b7PtRxNktea+iPWYgc1zO+OQBMW9ZmRLj9THTnOeiAoxTDz2ub0Fw==}
+  docx@9.16.2:
+    resolution: {integrity: sha512-fAfSwHxuZMad4f3c8A58mATZIv9SV4bm2rDBoFHvUaGdeT06SvJpLY0Q+eJAvCNCnIISQr1Hmu740y83WJa77w==}
     engines: {node: '>=16'}
 
   dom-serializer@2.0.0:
@@ -3619,7 +3619,7 @@ snapshots:
 
   dfa@2.0.0: {}
 
-  docx@9.16.0:
+  docx@9.16.2:
     dependencies:
       '@types/node': 26.6.10
       fflate: 0.8.3
